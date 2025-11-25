@@ -1,0 +1,13 @@
+streamlit
+yfinance
+pandas
+numpy
+scikit-learn
+statsmodels
+plotly
+openai
+python-dotenv
+fpdf>=1.7
+kaleido
+arch
+matplotlib
